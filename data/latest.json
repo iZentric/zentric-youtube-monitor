@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-29T15:14:16.127678+00:00",
+  "fetched_at": "2026-11-30T18:36:16.270409+00:00",
   "channels": [
     {
       "name": "Zentric Minecraft",
@@ -112,6 +112,20 @@
       "channel_url": "https://www.youtube.com/channel/UCGh69zTKqqo4vPIJOndt32w",
       "latest": [
         {
+          "video_id": "4ScsBRFHxN0",
+          "title": "Playing Fortnite with Horror Games.",
+          "published": null,
+          "duration": 1686,
+          "url": "https://www.youtube.com/watch?v=4ScsBRFHxN0"
+        },
+        {
+          "video_id": "NdHbr4Wb2QI",
+          "title": "An Adventure with the Van",
+          "published": null,
+          "duration": 1828,
+          "url": "https://www.youtube.com/watch?v=NdHbr4Wb2QI"
+        },
+        {
           "video_id": "a2zNEeAiRWU",
           "title": "Exploring the Ocean in GTA 6..",
           "published": null,
@@ -201,20 +215,6 @@
           "published": null,
           "duration": 1438,
           "url": "https://www.youtube.com/watch?v=2IUojuAbX9s"
-        },
-        {
-          "video_id": "Ti-9undABbA",
-          "title": "calu face baie cine doamne o facut jocu asta horror",
-          "published": null,
-          "duration": 5179,
-          "url": "https://www.youtube.com/watch?v=Ti-9undABbA"
-        },
-        {
-          "video_id": "O7ee6bKITbc",
-          "title": "What's inside the EGG?",
-          "published": null,
-          "duration": 5685,
-          "url": "https://www.youtube.com/watch?v=O7ee6bKITbc"
         }
       ]
     },
@@ -224,6 +224,13 @@
       "channel_url": "https://www.youtube.com/channel/UC7Tmdxj18fdu4tTtxVUhoCA",
       "latest": [
         {
+          "video_id": "vZtyKdcb7y0",
+          "title": "Caut PIRATE TOKEN cu KLORNA pe FORTNITE !",
+          "published": null,
+          "duration": 1697,
+          "url": "https://www.youtube.com/watch?v=vZtyKdcb7y0"
+        },
+        {
           "video_id": "zOOEI7yWg3c",
           "title": "TIKTOK-URI AMUZANTE de la SCOALA 😂",
           "published": null,
@@ -232,21 +239,21 @@
         },
         {
           "video_id": "SytoI4lxfZ0",
-          "title": "Am prins VITEZA 999 pe TOBOGAN cu APA !",
+          "title": "Am fost la AQUA PARK cu TOTII !",
           "published": null,
           "duration": 1285,
           "url": "https://www.youtube.com/watch?v=SytoI4lxfZ0"
         },
         {
           "video_id": "HGAaSrpZCTk",
-          "title": "CINE este IEPURELE de sub MASCA ?",
+          "title": "Jocul cu IEPURELE Nu este REAL.",
           "published": null,
           "duration": 1732,
           "url": "https://www.youtube.com/watch?v=HGAaSrpZCTk"
         },
         {
           "video_id": "AYj9FYEoa3Y",
-          "title": "CE au zis COPII despre PAM PAM ?",
+          "title": "Parerea ABONATILOR despre Sucul PAM PAM..",
           "published": null,
           "duration": 1136,
           "url": "https://www.youtube.com/watch?v=AYj9FYEoa3Y"
@@ -260,7 +267,7 @@
         },
         {
           "video_id": "xvn1NlczKxA",
-          "title": "Ce SCRIU = Se INTAMPLA pe Roblox !",
+          "title": "ORICE am SCRIS, se INTAMPLA pe Roblox !",
           "published": null,
           "duration": 1167,
           "url": "https://www.youtube.com/watch?v=xvn1NlczKxA"
@@ -274,14 +281,14 @@
         },
         {
           "video_id": "cdfAedE9A-I",
-          "title": "Am facut HOT DOG cu PAM PAM !",
+          "title": "A venit dupa HotDog cu PAM PAM in EL 😂",
           "published": null,
           "duration": 1454,
           "url": "https://www.youtube.com/watch?v=cdfAedE9A-I"
         },
         {
           "video_id": "E0QmcQ4sLYQ",
-          "title": "VREI un PAM PAM din KAUFLAND ?",
+          "title": "Am facut un KAUFLAND ca sa beau PAM PAM 😂",
           "published": null,
           "duration": 1198,
           "url": "https://www.youtube.com/watch?v=E0QmcQ4sLYQ"
@@ -320,13 +327,6 @@
           "published": null,
           "duration": 1061,
           "url": "https://www.youtube.com/watch?v=5E-rGTAsQa8"
-        },
-        {
-          "video_id": "qHoY2g_YYHA",
-          "title": "Vrei PAM PAM sau HOT DOG ?",
-          "published": null,
-          "duration": 1573,
-          "url": "https://www.youtube.com/watch?v=qHoY2g_YYHA"
         }
       ]
     },
@@ -337,7 +337,7 @@
       "latest": [
         {
           "video_id": "3UN_HGyec9I",
-          "title": "CINE E MAI PUTUROS: VALERIU, MIHA SAU ADY?!",
+          "title": "TRAGEM PÂRȚURI cu Miha și Ady!!",
           "published": null,
           "duration": 1691,
           "url": "https://www.youtube.com/watch?v=3UN_HGyec9I"
