@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-30T18:36:16.270409+00:00",
+  "fetched_at": "2026-12-02T01:29:37.149615+00:00",
   "channels": [
     {
       "name": "Zentric Minecraft",
@@ -112,6 +112,13 @@
       "channel_url": "https://www.youtube.com/channel/UCGh69zTKqqo4vPIJOndt32w",
       "latest": [
         {
+          "video_id": "LZmz9LHBOE0",
+          "title": "ROMANIAAAAAAAAAAAAAAAAAAAA",
+          "published": null,
+          "duration": 1046,
+          "url": "https://www.youtube.com/watch?v=LZmz9LHBOE0"
+        },
+        {
           "video_id": "4ScsBRFHxN0",
           "title": "Playing Fortnite with Horror Games.",
           "published": null,
@@ -208,13 +215,6 @@
           "published": null,
           "duration": 1361,
           "url": "https://www.youtube.com/watch?v=Tgez84mceRo"
-        },
-        {
-          "video_id": "2IUojuAbX9s",
-          "title": "I'm drawing for the Contest..",
-          "published": null,
-          "duration": 1438,
-          "url": "https://www.youtube.com/watch?v=2IUojuAbX9s"
         }
       ]
     },
@@ -224,8 +224,15 @@
       "channel_url": "https://www.youtube.com/channel/UC7Tmdxj18fdu4tTtxVUhoCA",
       "latest": [
         {
+          "video_id": "IAaZw22FNZ0",
+          "title": "Despre Jocul ROMANESC de pe Roblox !",
+          "published": null,
+          "duration": 1012,
+          "url": "https://www.youtube.com/watch?v=IAaZw22FNZ0"
+        },
+        {
           "video_id": "vZtyKdcb7y0",
-          "title": "Caut PIRATE TOKEN cu KLORNA pe FORTNITE !",
+          "title": "Am JUCAT Fortnite cu KLORNA !",
           "published": null,
           "duration": 1697,
           "url": "https://www.youtube.com/watch?v=vZtyKdcb7y0"
@@ -239,14 +246,14 @@
         },
         {
           "video_id": "SytoI4lxfZ0",
-          "title": "Am fost la AQUA PARK cu TOTII !",
+          "title": "Am prins VITEZA 999 pe TOBOGAN cu APA !",
           "published": null,
           "duration": 1285,
           "url": "https://www.youtube.com/watch?v=SytoI4lxfZ0"
         },
         {
           "video_id": "HGAaSrpZCTk",
-          "title": "Jocul cu IEPURELE Nu este REAL.",
+          "title": "CINE este IEPURELE de sub MASCA ?",
           "published": null,
           "duration": 1732,
           "url": "https://www.youtube.com/watch?v=HGAaSrpZCTk"
@@ -281,7 +288,7 @@
         },
         {
           "video_id": "cdfAedE9A-I",
-          "title": "A venit dupa HotDog cu PAM PAM in EL 😂",
+          "title": "Am facut HOT DOG cu PAM PAM !",
           "published": null,
           "duration": 1454,
           "url": "https://www.youtube.com/watch?v=cdfAedE9A-I"
@@ -320,13 +327,6 @@
           "published": null,
           "duration": 1520,
           "url": "https://www.youtube.com/watch?v=wdzm_qIn43k"
-        },
-        {
-          "video_id": "5E-rGTAsQa8",
-          "title": "Am gasit un LOC Secret cu PAM PAM ?",
-          "published": null,
-          "duration": 1061,
-          "url": "https://www.youtube.com/watch?v=5E-rGTAsQa8"
         }
       ]
     },
