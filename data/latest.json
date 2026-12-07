@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06T15:21:25.586258+00:00",
+  "fetched_at": "2026-12-07T18:41:17.074867+00:00",
   "channels": [
     {
       "name": "Zentric Minecraft",
@@ -22,7 +22,7 @@
         },
         {
           "video_id": "3x0DheW5lcI",
-          "title": "POKECITY?! ?? Ep. 1 | THE NEW POKEMON SMP with NOCIVANU!",
+          "title": "POKECITY?! ?? Ep. 1 | NOUL SMP CU POKEMONI alaturi de NOCIVANU'!",
           "published": null,
           "duration": 2153,
           "url": "https://www.youtube.com/watch?v=3x0DheW5lcI"
@@ -43,7 +43,7 @@
         },
         {
           "video_id": "l8YWOqTS8Hg",
-          "title": "SUPER CITY but I am TOO FAST ! ⚡",
+          "title": "SUPER CITY dar sunt PREA RAPID ! ⚡",
           "published": null,
           "duration": 374,
           "url": "https://www.youtube.com/watch?v=l8YWOqTS8Hg"
@@ -57,7 +57,7 @@
         },
         {
           "video_id": "SCYPFmn-E8o",
-          "title": "I FOUND ALL THE GOLD IN SUPERCITY FOR THE MYSTERIO SKIN! ⛔️",
+          "title": "AM REUȘIT SĂ FAC COSTUMUL LUI MYSTERIO ÎN SUPERCITY! (S-A ÎNTÂMPLAT CEVA RĂU) 😱",
           "published": null,
           "duration": 1437,
           "url": "https://www.youtube.com/watch?v=SCYPFmn-E8o"
@@ -111,6 +111,20 @@
       "channel_id": "UCGh69zTKqqo4vPIJOndt32w",
       "channel_url": "https://www.youtube.com/channel/UCGh69zTKqqo4vPIJOndt32w",
       "latest": [
+        {
+          "video_id": "AoWQkGw4mqY",
+          "title": "Motocicleta 67",
+          "published": null,
+          "duration": 2550,
+          "url": "https://www.youtube.com/watch?v=AoWQkGw4mqY"
+        },
+        {
+          "video_id": "PWMCs_i5_1Y",
+          "title": "Saint Nicholas Has Arrived..",
+          "published": null,
+          "duration": 1004,
+          "url": "https://www.youtube.com/watch?v=PWMCs_i5_1Y"
+        },
         {
           "video_id": "wEAQ43KfPBc",
           "title": "Plane 67",
@@ -201,20 +215,6 @@
           "published": null,
           "duration": 2928,
           "url": "https://www.youtube.com/watch?v=81WePQzH8cQ"
-        },
-        {
-          "video_id": "A0GfCeJUAAI",
-          "title": "Am SPART Oul..",
-          "published": null,
-          "duration": 4382,
-          "url": "https://www.youtube.com/watch?v=A0GfCeJUAAI"
-        },
-        {
-          "video_id": "cBFw852afaU",
-          "title": "Hunting BIGFOOT in GTA 6",
-          "published": null,
-          "duration": 2114,
-          "url": "https://www.youtube.com/watch?v=cBFw852afaU"
         }
       ]
     },
@@ -224,6 +224,13 @@
       "channel_url": "https://www.youtube.com/channel/UC7Tmdxj18fdu4tTtxVUhoCA",
       "latest": [
         {
+          "video_id": "03HI8l5y_Q8",
+          "title": "CINE mai STIE Jocul cu PORCUL ?",
+          "published": null,
+          "duration": 1614,
+          "url": "https://www.youtube.com/watch?v=03HI8l5y_Q8"
+        },
+        {
           "video_id": "dUd-Ddhk3T4",
           "title": "Am LEGAT 100 de BALOANE de CAPRA din OHIO !",
           "published": null,
@@ -232,7 +239,7 @@
         },
         {
           "video_id": "vVg2HFUc-UU",
-          "title": "CINE s-a ASCUNS in Aqua PARK ?",
+          "title": "M-am ASCUNS in Aqua Park PAM PAM !",
           "published": null,
           "duration": 1904,
           "url": "https://www.youtube.com/watch?v=vVg2HFUc-UU"
@@ -246,28 +253,28 @@
         },
         {
           "video_id": "6CiLul7uHnc",
-          "title": "FUGI de OMUL NEGRU pe APA !",
+          "title": "Am mers 1000 METRI in Jos pe APA !",
           "published": null,
           "duration": 2533,
           "url": "https://www.youtube.com/watch?v=6CiLul7uHnc"
         },
         {
           "video_id": "NtBPD-CSgm8",
-          "title": "CE am GASIT in GTA 6 ?",
+          "title": "NU intra in CASA ASTA din  GTA 6 !",
           "published": null,
           "duration": 1394,
           "url": "https://www.youtube.com/watch?v=NtBPD-CSgm8"
         },
         {
           "video_id": "IAaZw22FNZ0",
-          "title": "TESTEZ Jocuri in ROMANA pe Roblox !",
+          "title": "Despre Jocul ROMANESC de pe Roblox !",
           "published": null,
           "duration": 1012,
           "url": "https://www.youtube.com/watch?v=IAaZw22FNZ0"
         },
         {
           "video_id": "vZtyKdcb7y0",
-          "title": "Caut PIRATE TOKEN cu KLORNA pe FORTNITE !",
+          "title": "Am JUCAT Fortnite cu KLORNA !",
           "published": null,
           "duration": 1697,
           "url": "https://www.youtube.com/watch?v=vZtyKdcb7y0"
@@ -281,14 +288,14 @@
         },
         {
           "video_id": "SytoI4lxfZ0",
-          "title": "Am prins VITEZA 999 pe TOBOGAN cu APA !",
+          "title": "Am fost la AQUA PARK cu TOTII !",
           "published": null,
           "duration": 1285,
           "url": "https://www.youtube.com/watch?v=SytoI4lxfZ0"
         },
         {
           "video_id": "HGAaSrpZCTk",
-          "title": "NU Juca Jocul cu IEPURE pe Roblox..",
+          "title": "CINE este IEPURELE de sub MASCA ?",
           "published": null,
           "duration": 1732,
           "url": "https://www.youtube.com/watch?v=HGAaSrpZCTk"
@@ -320,13 +327,6 @@
           "published": null,
           "duration": 1024,
           "url": "https://www.youtube.com/watch?v=9CyxeYzD4T0"
-        },
-        {
-          "video_id": "cdfAedE9A-I",
-          "title": "A venit dupa HotDog cu PAM PAM in EL 😂",
-          "published": null,
-          "duration": 1454,
-          "url": "https://www.youtube.com/watch?v=cdfAedE9A-I"
         }
       ]
     },
