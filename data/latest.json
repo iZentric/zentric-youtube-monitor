@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-15T00:49:47.423062+00:00",
+  "fetched_at": "2026-12-16T01:59:24.761376+00:00",
   "channels": [
     {
       "name": "Zentric Minecraft",
@@ -112,6 +112,13 @@
       "channel_url": "https://www.youtube.com/channel/UCGh69zTKqqo4vPIJOndt32w",
       "latest": [
         {
+          "video_id": "S6_cDrD0lBM",
+          "title": "Shoveling snow..",
+          "published": null,
+          "duration": 1603,
+          "url": "https://www.youtube.com/watch?v=S6_cDrD0lBM"
+        },
+        {
           "video_id": "09yhEpC-qCo",
           "title": "Open the door for Santa",
           "published": null,
@@ -208,13 +215,6 @@
           "published": null,
           "duration": 1046,
           "url": "https://www.youtube.com/watch?v=LZmz9LHBOE0"
-        },
-        {
-          "video_id": "4ScsBRFHxN0",
-          "title": "Playing Fortnite with Horror Games.",
-          "published": null,
-          "duration": 1686,
-          "url": "https://www.youtube.com/watch?v=4ScsBRFHxN0"
         }
       ]
     },
@@ -224,6 +224,13 @@
       "channel_url": "https://www.youtube.com/channel/UC7Tmdxj18fdu4tTtxVUhoCA",
       "latest": [
         {
+          "video_id": "hVvgzce7WIE",
+          "title": "SCAP de CHEILE Jupiter !",
+          "published": null,
+          "duration": 2424,
+          "url": "https://www.youtube.com/watch?v=hVvgzce7WIE"
+        },
+        {
           "video_id": "7MTJlBEP1lo",
           "title": "Cant COLINDE... si este RAU 😂",
           "published": null,
@@ -232,7 +239,7 @@
         },
         {
           "video_id": "nf1UEwqldcE",
-          "title": "ADEVARUL despre Acest YouTuber..",
+          "title": "Un YOUTUBER a vrut sa ma OMOARE..",
           "published": null,
           "duration": 1146,
           "url": "https://www.youtube.com/watch?v=nf1UEwqldcE"
@@ -320,13 +327,6 @@
           "published": null,
           "duration": 1012,
           "url": "https://www.youtube.com/watch?v=IAaZw22FNZ0"
-        },
-        {
-          "video_id": "vZtyKdcb7y0",
-          "title": "Am JUCAT Fortnite cu KLORNA !",
-          "published": null,
-          "duration": 1697,
-          "url": "https://www.youtube.com/watch?v=vZtyKdcb7y0"
         }
       ]
     },
