@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16T16:48:15.594449+00:00",
+  "fetched_at": "2026-12-17T12:32:48.295093+00:00",
   "channels": [
     {
       "name": "Zentric Minecraft",
@@ -112,6 +112,13 @@
       "channel_url": "https://www.youtube.com/channel/UCGh69zTKqqo4vPIJOndt32w",
       "latest": [
         {
+          "video_id": "4n3oHd_AvsQ",
+          "title": "The RV Adventure 67",
+          "published": null,
+          "duration": 2614,
+          "url": "https://www.youtube.com/watch?v=4n3oHd_AvsQ"
+        },
+        {
           "video_id": "S6_cDrD0lBM",
           "title": "Shoveling snow..",
           "published": null,
@@ -208,13 +215,6 @@
           "published": null,
           "duration": 1300,
           "url": "https://www.youtube.com/watch?v=Yj1hGFxug0Y"
-        },
-        {
-          "video_id": "LZmz9LHBOE0",
-          "title": "ROMANIAAAAAAAAAAAAAAAAAAAA",
-          "published": null,
-          "duration": 1046,
-          "url": "https://www.youtube.com/watch?v=LZmz9LHBOE0"
         }
       ]
     },
@@ -232,7 +232,7 @@
         },
         {
           "video_id": "hVvgzce7WIE",
-          "title": "SCAP de CHEILE Jupiter !",
+          "title": "Am plecat pe JUPITER dupa CHEI..",
           "published": null,
           "duration": 2424,
           "url": "https://www.youtube.com/watch?v=hVvgzce7WIE"
