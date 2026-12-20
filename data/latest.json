@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T11:36:52.552901+00:00",
+  "fetched_at": "2026-12-20T11:44:42.614746+00:00",
   "channels": [
     {
       "name": "Zentric Minecraft",
@@ -71,14 +71,14 @@
         },
         {
           "video_id": "kgSoNWKmLpc",
-          "title": "NO ONE CAN TOUCH ME ANYMORE WITH THIS SUIT II!",
+          "title": "NIMENI NU MA MAI POATE ATINGE CU ACEST COSTUM II!",
           "published": null,
           "duration": 1200,
           "url": "https://www.youtube.com/watch?v=kgSoNWKmLpc"
         },
         {
           "video_id": "oJMhaYI6I04",
-          "title": "WE PLAYED HIDE & SEEK ON SUPERCITY WITH NOCIVANU!",
+          "title": "HIDE & SEEK PE SUPERCITY: AM FOST GĂSIT ÎN ULTIMA SECUNDĂ!",
           "published": null,
           "duration": 886,
           "url": "https://www.youtube.com/watch?v=oJMhaYI6I04"
@@ -111,6 +111,13 @@
       "channel_id": "UCGh69zTKqqo4vPIJOndt32w",
       "channel_url": "https://www.youtube.com/channel/UCGh69zTKqqo4vPIJOndt32w",
       "latest": [
+        {
+          "video_id": "b9gUEydjiKA",
+          "title": "Romanian Granny at Christmas..",
+          "published": null,
+          "duration": 4165,
+          "url": "https://www.youtube.com/watch?v=b9gUEydjiKA"
+        },
         {
           "video_id": "Wr75cccVJqw",
           "title": "UN Territory Attacked by the Black Army..",
@@ -208,13 +215,6 @@
           "published": null,
           "duration": 1453,
           "url": "https://www.youtube.com/watch?v=wEAQ43KfPBc"
-        },
-        {
-          "video_id": "6PmJ05ezXrc",
-          "title": "Military Attack with RPG..",
-          "published": null,
-          "duration": 4255,
-          "url": "https://www.youtube.com/watch?v=6PmJ05ezXrc"
         }
       ]
     },
@@ -224,8 +224,15 @@
       "channel_url": "https://www.youtube.com/channel/UC7Tmdxj18fdu4tTtxVUhoCA",
       "latest": [
         {
+          "video_id": "Z14qiiitf04",
+          "title": "NU te duce LA COLINDAT in Casa ASTA !",
+          "published": null,
+          "duration": 3835,
+          "url": "https://www.youtube.com/watch?v=Z14qiiitf04"
+        },
+        {
           "video_id": "rQ2oeqdR3fM",
-          "title": "La TINE a NINS ? La MINE DA !",
+          "title": "BATAIE cu ZAPADA pe Minecraft !",
           "published": null,
           "duration": 1318,
           "url": "https://www.youtube.com/watch?v=rQ2oeqdR3fM"
@@ -320,13 +327,6 @@
           "published": null,
           "duration": 1177,
           "url": "https://www.youtube.com/watch?v=dUd-Ddhk3T4"
-        },
-        {
-          "video_id": "vVg2HFUc-UU",
-          "title": "M-am ASCUNS in Aqua Park PAM PAM !",
-          "published": null,
-          "duration": 1904,
-          "url": "https://www.youtube.com/watch?v=vVg2HFUc-UU"
         }
       ]
     },
