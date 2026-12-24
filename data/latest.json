@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-23T13:15:14.268478+00:00",
+  "fetched_at": "2026-12-24T13:25:34.405202+00:00",
   "channels": [
     {
       "name": "Zentric Minecraft",
@@ -71,14 +71,14 @@
         },
         {
           "video_id": "kgSoNWKmLpc",
-          "title": "NIMENI NU MA MAI POATE ATINGE CU ACEST COSTUM II!",
+          "title": "NO ONE CAN TOUCH ME ANYMORE WITH THIS SUIT II!",
           "published": null,
           "duration": 1200,
           "url": "https://www.youtube.com/watch?v=kgSoNWKmLpc"
         },
         {
           "video_id": "oJMhaYI6I04",
-          "title": "HIDE & SEEK PE SUPERCITY: AM FOST GĂSIT ÎN ULTIMA SECUNDĂ!",
+          "title": "WE PLAYED HIDE & SEEK ON SUPERCITY WITH NOCIVANU!",
           "published": null,
           "duration": 886,
           "url": "https://www.youtube.com/watch?v=oJMhaYI6I04"
@@ -111,6 +111,13 @@
       "channel_id": "UCGh69zTKqqo4vPIJOndt32w",
       "channel_url": "https://www.youtube.com/channel/UCGh69zTKqqo4vPIJOndt32w",
       "latest": [
+        {
+          "video_id": "dpmlly8FRGs",
+          "title": "Santa Claus is KNOCKING at the door..",
+          "published": null,
+          "duration": 1402,
+          "url": "https://www.youtube.com/watch?v=dpmlly8FRGs"
+        },
         {
           "video_id": "scIpe13sZa8",
           "title": "We're making a HOME in the Caravan 67",
@@ -208,13 +215,6 @@
           "published": null,
           "duration": 2126,
           "url": "https://www.youtube.com/watch?v=Fm8A4ittjoc"
-        },
-        {
-          "video_id": "X57S7tTCzGI",
-          "title": "I HUNTED BIGFOOT in GTA6",
-          "published": null,
-          "duration": 3272,
-          "url": "https://www.youtube.com/watch?v=X57S7tTCzGI"
         }
       ]
     },
@@ -224,15 +224,29 @@
       "channel_url": "https://www.youtube.com/channel/UC7Tmdxj18fdu4tTtxVUhoCA",
       "latest": [
         {
+          "video_id": "hVvEmLzxbJE",
+          "title": "CE facem de CRĂCIUN 2026 ?",
+          "published": null,
+          "duration": 1585,
+          "url": "https://www.youtube.com/watch?v=hVvEmLzxbJE"
+        },
+        {
+          "video_id": "YH3a3X-wz9Y",
+          "title": "Se BAT pentru Concurs de SARIT !",
+          "published": null,
+          "duration": 932,
+          "url": "https://www.youtube.com/watch?v=YH3a3X-wz9Y"
+        },
+        {
           "video_id": "6C3ql7bsZyI",
-          "title": "NU deschide USA La MOSU Fake..",
+          "title": "Ma ASCUNDE de MOSU cel FAKE !",
           "published": null,
           "duration": 1386,
           "url": "https://www.youtube.com/watch?v=6C3ql7bsZyI"
         },
         {
           "video_id": "V7wSfqmjkws",
-          "title": "Familia STRICTA de CRACIUN..",
+          "title": "SCAPA de Mama STRICTA de CRACIUN !",
           "published": null,
           "duration": 1527,
           "url": "https://www.youtube.com/watch?v=V7wSfqmjkws"
@@ -313,20 +327,6 @@
           "published": null,
           "duration": 1122,
           "url": "https://www.youtube.com/watch?v=y3lMM36PK3g"
-        },
-        {
-          "video_id": "pbFP3fo2ixU",
-          "title": "ZAB ZAB ZAB",
-          "published": null,
-          "duration": 2491,
-          "url": "https://www.youtube.com/watch?v=pbFP3fo2ixU"
-        },
-        {
-          "video_id": "h_prpAOHvDM",
-          "title": "Asta NU este MOS CRACIUN 💀",
-          "published": null,
-          "duration": 1442,
-          "url": "https://www.youtube.com/watch?v=h_prpAOHvDM"
         }
       ]
     },
