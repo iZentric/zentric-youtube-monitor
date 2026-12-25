@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-24T13:25:34.405202+00:00",
+  "fetched_at": "2026-12-25T13:13:20.701850+00:00",
   "channels": [
     {
       "name": "Zentric Minecraft",
@@ -112,6 +112,13 @@
       "channel_url": "https://www.youtube.com/channel/UCGh69zTKqqo4vPIJOndt32w",
       "latest": [
         {
+          "video_id": "z4I5APJcgRA",
+          "title": "SANTA IS COMING",
+          "published": null,
+          "duration": 1276,
+          "url": "https://www.youtube.com/watch?v=z4I5APJcgRA"
+        },
+        {
           "video_id": "dpmlly8FRGs",
           "title": "Santa Claus is KNOCKING at the door..",
           "published": null,
@@ -208,13 +215,6 @@
           "published": null,
           "duration": 2580,
           "url": "https://www.youtube.com/watch?v=qKdyt40tjZ0"
-        },
-        {
-          "video_id": "Fm8A4ittjoc",
-          "title": "I'm confusing Flight 67.",
-          "published": null,
-          "duration": 2126,
-          "url": "https://www.youtube.com/watch?v=Fm8A4ittjoc"
         }
       ]
     },
@@ -224,10 +224,17 @@
       "channel_url": "https://www.youtube.com/channel/UC7Tmdxj18fdu4tTtxVUhoCA",
       "latest": [
         {
+          "video_id": "lq4V_luo3GA",
+          "title": "A venit La GEAM in Noaptea de CRACIUN..",
+          "published": null,
+          "duration": 1427,
+          "url": "https://www.youtube.com/watch?v=lq4V_luo3GA"
+        },
+        {
           "video_id": "hVvEmLzxbJE",
           "title": "CE facem de CRĂCIUN 2026 ?",
           "published": null,
-          "duration": 1585,
+          "duration": 1575,
           "url": "https://www.youtube.com/watch?v=hVvEmLzxbJE"
         },
         {
@@ -320,13 +327,6 @@
           "published": null,
           "duration": 931,
           "url": "https://www.youtube.com/watch?v=Q4BgZnrFDT4"
-        },
-        {
-          "video_id": "y3lMM36PK3g",
-          "title": "Cine SARE cel mai DEPARTE ?",
-          "published": null,
-          "duration": 1122,
-          "url": "https://www.youtube.com/watch?v=y3lMM36PK3g"
         }
       ]
     },
