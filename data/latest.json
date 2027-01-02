@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-01T14:38:36.233346+00:00",
+  "fetched_at": "2027-01-02T13:11:11.117853+00:00",
   "channels": [
     {
       "name": "Zentric Minecraft",
@@ -8,7 +8,7 @@
       "latest": [
         {
           "video_id": "vctn6Jxk2c8",
-          "title": "RUN! NOCIVANU KIDNAPPED BABY PIKACHU... (POKECITY)",
+          "title": "FUGI! NOCIVANU l-a RĂPIT pe BEBE PIKACHU... (POKECITY)",
           "published": null,
           "duration": 947,
           "url": "https://www.youtube.com/watch?v=vctn6Jxk2c8"
@@ -57,7 +57,7 @@
         },
         {
           "video_id": "SCYPFmn-E8o",
-          "title": "I FOUND ALL THE GOLD IN SUPERCITY FOR THE MYSTERIO SKIN! ⛔️",
+          "title": "AM REUȘIT SĂ FAC COSTUMUL LUI MYSTERIO ÎN SUPERCITY! (S-A ÎNTÂMPLAT CEVA RĂU) 😱",
           "published": null,
           "duration": 1437,
           "url": "https://www.youtube.com/watch?v=SCYPFmn-E8o"
@@ -111,6 +111,13 @@
       "channel_id": "UCGh69zTKqqo4vPIJOndt32w",
       "channel_url": "https://www.youtube.com/channel/UCGh69zTKqqo4vPIJOndt32w",
       "latest": [
+        {
+          "video_id": "t6q5lozLipo",
+          "title": "Spionam ARMATA Neagra..",
+          "published": null,
+          "duration": 3626,
+          "url": "https://www.youtube.com/watch?v=t6q5lozLipo"
+        },
         {
           "video_id": "1RmeoQ8TQ5U",
           "title": "Goofy..",
@@ -208,13 +215,6 @@
           "published": null,
           "duration": 3805,
           "url": "https://www.youtube.com/watch?v=Wr75cccVJqw"
-        },
-        {
-          "video_id": "UhicoO04Rsc",
-          "title": "Cheating on the TEST",
-          "published": null,
-          "duration": 1148,
-          "url": "https://www.youtube.com/watch?v=UhicoO04Rsc"
         }
       ]
     },
@@ -224,22 +224,29 @@
       "channel_url": "https://www.youtube.com/channel/UC7Tmdxj18fdu4tTtxVUhoCA",
       "latest": [
         {
+          "video_id": "Ev3GpYG6jbI",
+          "title": "Mi-am CUMPARAT un KUKIRIN G67",
+          "published": null,
+          "duration": 1040,
+          "url": "https://www.youtube.com/watch?v=Ev3GpYG6jbI"
+        },
+        {
           "video_id": "EOKpsGCuNtE",
-          "title": "Despre MĂTUȘA mea cea STRICTĂ..",
+          "title": "Mătușa este cam STRICTĂ de ANUL NOU..",
           "published": null,
           "duration": 2204,
           "url": "https://www.youtube.com/watch?v=EOKpsGCuNtE"
         },
         {
           "video_id": "s30ergOHhFU",
-          "title": "ULTIMA ZI din 2026 !",
+          "title": "CE vine in Anul 2027 ?",
           "published": null,
           "duration": 1629,
           "url": "https://www.youtube.com/watch?v=s30ergOHhFU"
         },
         {
           "video_id": "a2dXv8xyeCA",
-          "title": "NU ARE SENS ???",
+          "title": "Jocul asta NU are SENS",
           "published": null,
           "duration": 2055,
           "url": "https://www.youtube.com/watch?v=a2dXv8xyeCA"
@@ -320,13 +327,6 @@
           "published": null,
           "duration": 1318,
           "url": "https://www.youtube.com/watch?v=rQ2oeqdR3fM"
-        },
-        {
-          "video_id": "T1nS4muJkiY",
-          "title": "Salvez LUMEA de la KIES !",
-          "published": null,
-          "duration": 1578,
-          "url": "https://www.youtube.com/watch?v=T1nS4muJkiY"
         }
       ]
     },
